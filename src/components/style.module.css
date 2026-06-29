@@ -1,0 +1,238 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+  overflow: hidden;
+}
+#App {
+  display: flex;
+}
+#leftMenu {
+  width: 12vw;
+  background-color: #f8f7f8;
+  height: 100vh;
+  overflow: auto;
+  border-right: 1px solid #e0e3e7;
+}
+
+#newTaskButton {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin: 25px;
+  margin-top: 50px;
+  padding: 10px;
+  width: 150px;
+  border-radius: 18px;
+  box-shadow: 0px 0px 5px gray;
+}
+
+.activeItemSideBar {
+  background-color: #c9daf8bb;
+  padding: 10px;
+  padding-left: 25px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  border-radius: 18px;
+  width: 170px;
+  transform: translateX(-10px);
+  color: #486ed6;
+  font-weight: bolder;
+}
+.activeItemSideBar img {
+  background-color: #4979e6;
+  border-radius: 50%;
+}
+
+#bodyPart {
+  margin-top: 25px;
+  padding: 25px;
+  padding-left: 25%;
+  width: fit-content;
+}
+
+#bodyPart h2 {
+  font-weight: normal;
+  font-size: 22pt;
+}
+
+#taskInput {
+  margin-top: 25px;
+  padding: 15px;
+  border: 1.5px solid #ccc;
+  border-radius: 14px;
+  width: 26vw;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s;
+}
+
+#taskInput:focus {
+  border-color: #4caf50;
+  box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.15);
+}
+
+#addTaskBtn {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-left: 12px;
+  height: 40px;
+}
+
+#addTaskBtn:hover {
+  background-color: #43a047;
+}
+
+#addTaskBtn:active {
+  background-color: #388e3c;
+  transform: scale(0.97);
+}
+
+.taskContainer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 15px;
+  padding: 5px;
+  border-radius: 8px;
+}
+.taskContainer:hover{
+    background-color: rgba(212, 212, 212, 0.151);
+}
+.taskContainer:not(:last-child) {
+  border-bottom: 1px solid rgba(182, 182, 182, 0.637);
+}
+
+.completedCheckMark {
+  background-color: #43a047;
+  border-radius: 50%;
+}
+.completionMarkContainer {
+  display: flex;
+  align-items: center;
+}
+
+.taskPart {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.taskTitle {
+  font-size: larger;
+}
+
+.completedText {
+  color: #388e3c;
+  font-size: 14pt;
+}
+
+.completed{
+    text-decoration:line-through;
+}
+
+.taskRemoveButton{
+    background-color: #fff;
+    border: none;
+}
+
+.inputErrorText{
+    display: none;
+    margin-top: 15px;
+    color: red;
+}
+
+
+#deleteModal{
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 14px;
+    position: absolute;
+    top:35%;
+    left: 50%;
+    text-align: center;
+    z-index: 1001;
+    display: none;
+}
+
+#deleteModalTrashBin{
+    background-color: rgba(255, 0, 0, 0.185);
+    padding: 10px;
+    border-radius: 50%;
+    margin: 15px 0;
+}
+
+#deleteModal h3{
+    margin-bottom: 20px;
+}
+
+#deleteModal span{
+    margin: 0 12px;
+}
+
+#deleteModalButtonArea{
+    margin: 10px 0;
+    border-top: 1px solid rgba(128, 128, 128, 0.253);
+    padding-top: 10px;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.modalCancelBtn {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #3498db;
+    border: 1.5px solid #3498db;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.modalCancelBtn:hover {
+    background-color: #ebf5fb;
+}
+
+.modalCancelBtn:active {
+    transform: scale(0.97);
+}
+
+.modalDeleteBtn {
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #e74c3c;
+    border: 1.5px solid #e74c3c;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.modalDeleteBtn:hover {
+    background-color: #fdedec;
+}
+
+.modalDeleteBtn:active {
+    transform: scale(0.97);
+}
+
+#overlay{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.247);
+    z-index: 1000;
+    display: none;
+}
